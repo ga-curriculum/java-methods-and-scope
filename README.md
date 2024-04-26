@@ -2,7 +2,7 @@
 
 ## About
 
-tktk Write a short but descriptive summary of the content in this module.
+Gain the ability to articulate the relationship between parameters and methods, distinguishing various types of variable scope. You will be adept at identifying the components that constitute a method and applying proper naming conventions for both methods and variables. This educational experience aims to deepen understanding of method structure and scope in programming, ensuring learners are well-equipped to write clear and maintainable code.
 
 ## Prerequisites
 
