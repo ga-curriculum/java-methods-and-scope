@@ -1,4 +1,4 @@
-# ![[tktk Module Name] - tktk Microlesson Name](./assets/hero.png)
+# ![[tktk Module Name] - tktk Microlesson Name](./assets/write-methods.png)
 
 **Learning objective:** By the end of this lesson, students will be able to write methods using the correct naming conventions for methods and variables. 
 

@@ -1,4 +1,4 @@
-# ![[tktk Module Name]](./assets/tktk-hero.png)
+# ![[tktk Module Name]](./assets/java-methods-and-scope-header.png)
 
 ## About
 
@@ -6,9 +6,7 @@ Gain the ability to articulate the relationship between parameters and methods, 
 
 ## Prerequisites
 
-- tktk
-- tktk
-- tktk
+- None.
 
 ## Content
 

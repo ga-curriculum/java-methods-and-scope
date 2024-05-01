@@ -1,4 +1,4 @@
-# ![[tktk Module Name] - tktk Microlesson Name](./assets/hero.png)
+# ![[tktk Module Name] - tktk Microlesson Name](./assets/methods.png)
 
 **Learning objective:** By the end of this lesson, students will be able to explain the data types a method could retrun. 
 
