@@ -102,5 +102,3 @@ Create a new Java project in Eclipse and work through as many of these exercises
 
 - Why do we use methods?
 - When might you use a method?
-
-_Written by Kristen Tonga_

@@ -67,7 +67,7 @@ Any method called from within a `static` context must also be `static`. So for n
 
 A method can return a value, but the type of that returned value must be specified so the calling method knows what to do with it.
 
-Let's see how that works. Create a new Java program using the given console template from Eclipse, or create a basic class with an inner `main` method. Then, code the two methods below. Use the commented `print` statements to explain local scope.
+Let's see how that works. Create a new Java program using the given console template, or create a basic class with an inner `main` method. Then, code the two methods below. Use the commented `print` statements to explain local scope.
 
 The problem:
 
@@ -123,5 +123,3 @@ Take five minutes and discuss the following questions with the person next to yo
 - Why might you want to return a value from a method?
 
 Be ready to share your answers to the class.
-
-_Written by Kristen Tonga_
