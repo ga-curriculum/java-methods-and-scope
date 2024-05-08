@@ -12,9 +12,9 @@ Gain the ability to articulate the relationship between parameters and methods, 
 
 | Lesson | Time | Learning Objectives |
 | ------ |:----------:|:------ |
-| [Methods](./methods/README.md) | 35 min | Explain the data types a module could return. |
+| [Methods](./methods/README.md) | 45 min | Explain the data types a module could return. |
 | [Write Methods](./write-methods/README.md) | 45 min | Write methods using the correct naming coventions for methods and variables. |
-| **Total content**  | 80 min |  |
+| **Total content**  | 90 min |  |
 
 
 ## Resources 
