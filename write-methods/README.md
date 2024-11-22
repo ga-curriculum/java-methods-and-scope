@@ -1,22 +1,27 @@
-# ![[tktk Module Name] - tktk Microlesson Name](./assets/write-methods.png)
+<h1>
+  <span class="headline">Java Methods and Scope</span>
+  <span class="subhead">Write Methods</span>
+</h1>
 
-**Learning objective:** By the end of this lesson, students will be able to write methods using the correct naming conventions for methods and variables. 
+**Learning objective:** By the end of this lesson, students will be able to write methods using the correct naming conventions for methods and variables.
 
 ## Demo: More Methods (10 min)
 
-#### Method Name
+### Method Name
 
 The method name is what the method is called. It's important to be explicit in naming your method so that, when a new developer comes in, they'll understand what the method does just by looking at its name.
 
 By convention, a method name should be a **verb** in **camel case** — just like variable names. For example: `getName()`, not `GetName()` or `getname()` or `get_name()`.
 
-#### Parameters (Enclosed Within Parentheses)
+### Parameters (Enclosed Within Parentheses)
 
 Parameters are arguments passed into a method when it's called. This makes the method more dynamic.
 
 Let's look back at the `returnSum()` method.
 
-> **Knowledge Check**: What would you need to do if you wanted to pass a number to this method?
+<blockquote class="knowledge-check">
+  ❓ What would you need to do if you wanted to pass a number to this method?
+</blockquote>
 
 ```java
 public static int returnSum(int num1) {
@@ -25,7 +30,9 @@ public static int returnSum(int num1) {
 }
 ```
 
-> **Knowledge Check**: How about two numbers?
+<blockquote class="knowledge-check">
+  ❓ How about two numbers?
+</blockquote>
 
 ```java
 public static int returnSum(int num1, int num2) {
@@ -62,16 +69,17 @@ public static void myMethod(String[] vars) {}
 
 These two signatures are the same thing under the hood.
 
-> **Knowledge Check**: From where does the last one look familiar?
- 
+<blockquote class="knowledge-check">
+  ❓ Does the last one look familiar?
+</blockquote>
+
 Like `main`, `myMethod()` will take an indefinite amount of parameters of the type `String`. For now, just know that it exists.
 
 In Java, if a method declares a parameter, that **parameter** is required to be sent as an **argument** from the calling method.
 
-#### Method Body (Enclosed Within Curly Braces)
+### Method Body (Enclosed Within Curly Braces)
 
 This is where the main functionality of your method will be called.
-
 
 ## Independent Practice: Write a Few Methods (15 min)
 
@@ -79,24 +87,23 @@ Create a new Java project in Eclipse and work through as many of these exercises
 
 1. Write a method called `divide152By()`. It should accept a number as an argument and divide `152` by the given number. For example, the `divide152By` result of `2` — `152/2` — is `76`. Your method should return the result.
 
-    Use your method to find the following:
+   Use your method to find the following:
 
-    ```java
-    divide152By(3);
-    divide152By(43);
-    divide152By(8);
-    ```
+   ```java
+   divide152By(3);
+   divide152By(43);
+   divide152By(8);
+   ```
 
-2. Write a method called `transmogrifier()`. This method should accept three arguments, which you can assume will be numbers. Your method should return the "transmogrified" result, which is the product of the first two numbers raised to the power of the third number. For example, the transmogrified result of `5`, `3`, and `2` — `(5 times 3) to the power of 2` — is `225`.
-   
-    Use your method to find the following:
+2. Write a method called `transmogrify()`. This method should accept three arguments, which you can assume will be numbers. Your method should return the transmogrified result, which is the product of the first two numbers raised to the power of the third number. For example, the transmogrified result of `5`, `3`, and `2` — `(5 times 3) to the power of 2` — is `225`.
 
-    ```java
-    transmogrifier(5, 4, 3);
-    transmogrifier(13, 12, 5);
-    transmogrifier(42, 13, 7);
-    ```
+   Use your method to find the following:
 
+   ```java
+   transmogrify(5, 4, 3);
+   transmogrify(13, 12, 5);
+   transmogrify(42, 13, 7);
+   ```
 
 ## Conclusion (5 min)
 
