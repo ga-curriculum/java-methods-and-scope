@@ -1,16 +1,17 @@
-# ![[tktk Module Name] - tktk Microlesson Name](./assets/methods.png)
+<h1>
+  <span class="headline">Java Methods and Scope</span>
+  <span class="subhead">Methods</span>
+</h1>
 
-**Learning objective:** By the end of this lesson, students will be able to explain the data types a method could retrun. 
+**Learning objective:** By the end of this lesson, students will be able to explain the data types a method could return.
 
 ## Opening (5 min)
 
-In this lesson, we will learn about the two topics methods and scope. **Methods** are reusable chunks of code that complete some task, while **scope** defines where the variables actually have relevance in your program.
-
-----
+In this lesson, we will learn about the two topics: methods and scope. **Methods** are reusable chunks of code that complete some task, while **scope** defines where the variables actually have relevance in your program.
 
 ## Introduction: Writing Methods (5 min)
 
-#### `main` Method
+### `main` Method
 
 We've already met a method: the `main` method. Every Java program needs it. It's the entry point to the rest of the application, and it will invoke all of the other methods required by your program.
 
@@ -19,8 +20,6 @@ Let's briefly review it:
 ```java
 public static void main(String[] args)
 ```
-
------
 
 ## Demo: Let's Break It Down (15 min)
 
@@ -40,11 +39,12 @@ public                       void            interestingMethod(  String input  )
 
 ```
 
-#### Modifiers
- 
+### Modifiers
+
 Modifiers are used to modify how a method can be called.
 
 Access modifiers include:
+
 - **`private`**: Visible only to the class.
 - **`protected`**: Visible to the package and all subclasses.
 - **`public`**: Visible to the world.
@@ -52,6 +52,7 @@ Access modifiers include:
 When no access modifier is specified, the method is only visible to the class and package.
 
 Non-access modifiers include:
+
 - **`static`**: For creating class methods and variables.
 - **`final`**: For making something permanent.
 - **`abstract`**: For creating abstract classes and methods.
@@ -63,11 +64,11 @@ We'll explain more of what all of these keywords mean in later lessons. For now,
 
 Any method called from within a `static` context must also be `static`. So for now, use `public static` for all methods. Again, we'll explain more on what this means later.
 
-#### Return Type
+### Return Type
 
 A method can return a value, but the type of that returned value must be specified so the calling method knows what to do with it.
 
-Let's see how that works. Create a new Java program using the given console template, or create a basic class with an inner `main` method. Then, code the two methods below. Use the commented `print` statements to explain local scope.
+Let's see how that works. Create a new Java program using the given console template, or create a basic class with an inner `main` method. Then, code the two methods below. Use the commented out `print` statements to explain local scope.
 
 The problem:
 
@@ -112,8 +113,6 @@ class Main {
 ```
 
 A method executes until it reaches a `return` statement or a closing curly brace. If a data type has been specified, that data (or `null`) must be returned, or the code will not compile.
-
-----
 
 ## Independent Practice: Discuss (10 min)
 
