@@ -3,92 +3,43 @@
   <span class="subhead">Methods</span>
 </h1>
 
-**Learning objective:** By the end of this lesson, students will be able to explain the data types a method could return.
+**Learning objective:** By the end of this lesson, you'll be able to:
+- Explain what a Java method is.
+- Identify each part of a Java method definition and describe their function.
 
-## Opening (5 min)
+## Methods
+A **method** in Java is a block statement (a group of statements enclosed within curly braces`{}`) that performs a specific task. Once a method is defined, It can be called multiple times from other parts of the program, whenever that task needs to be performed.
 
-In this lesson, we will learn about the two topics: methods and scope. **Methods** are reusable chunks of code that complete some task, while **scope** defines where the variables actually have relevance in your program.
+## Method structure and functions
 
-## Introduction: Writing Methods (5 min)
-
-### `main` Method
-
-We've already met a method: the `main` method. Every Java program needs it. It's the entry point to the rest of the application, and it will invoke all of the other methods required by your program.
-
-Let's briefly review it:
-
+Java method structure:
 ```java
-public static void main(String[] args)
-```
-
-## Demo: Let's Break It Down (15 min)
-
-Let's look at what each part of this method does. We'll start with the basics, which we covered a bit in explaining the `main` method.
-
-<!-- **Instructor Note**: Write the method on the board (or add `body` to the `main` method signature at the appropriate time) and underline and label each part as you go through the following sections.-->
-
-```java
-public                       void            interestingMethod(  String input  )     throws IOException
-//<modifiers or visibility>  <return type>   <method name>    (  <parameters>  )     <exception list>
-{
-<opening brace>
-    System.out.println("I am making " + input + " interesting.")
-    <method body>
+modifier returnType methodName(parameters) {
+    // method's block statement
 }
-<closing brace>
-
 ```
+A Java method consists of :
+### **Modifier** 
+Modifiers are used to declare location from where a method can be called and when the method is available to be called. A method definition can have two types of modifiers.and **non-access modifiers** which define 
 
-### Modifiers
+1. **Access modifiers** which define from where a method can be called. Mentioning an access modifier is optional while defining the method. Their values could be:
 
-Modifiers are used to modify how a method can be called.
+   - **`private`**: Can be called only from within the class where the method is defined. `private` methods are not visible to other classes, even within the same package.
+   - **`protected`**: Can be called only from classes which reside in the same package in which the method's class resides, and its subclasses (child classes derived from a parent class to reuse the parent's code and add some more on top of it) which may reside in other packages.
+   - **`public`**: Can be called from any other java classes or packages.
+   - **_Default_ :**  If no modified is specified, the method can be called from classes within the same package.
+2. **Non-accesss modifiers** which define the ownership of the method. They are declared after the access modifier by convention. When dealing with simple classes, like we are doing now, a method could be:
+   - `static` : The method belongs to the class and is ready to be used once the class is defined.
+   - **_Default_** : If not specified, the method belongs to any object that has been instantiated (created) using the class. Until such an object is created, the method is not available to used.
 
-Access modifiers include:
+### **Return Type**
+The return type defines what the method produces as output after execution. The return type declaration is mandatory and follows the modifiers in a method declaration. A method could return the output of its execution as a primitive data type such as `int`, `float`, `double`, `char`, or `boolean`. It could return other java data structures such as `String`, `List`, arrays `[]`, etc. Once the return type is declared, a method must use a `return` statement to provide a value that matches the declared return type.
 
-- **`private`**: Visible only to the class.
-- **`protected`**: Visible to the package and all subclasses.
-- **`public`**: Visible to the world.
+Returning an output is optional for a method. However, declaring the return type in the method definition is mandatory. If a method just completes a task but doesn't return any output, the return type should be declared as `void`.
 
-When no access modifier is specified, the method is only visible to the class and package.
+Let's see how that works.
 
-Non-access modifiers include:
-
-- **`static`**: For creating class methods and variables.
-- **`final`**: For making something permanent.
-- **`abstract`**: For creating abstract classes and methods.
-- **`synchronized`**: For threads.
-
-We'll explain more of what all of these keywords mean in later lessons. For now, use `public`.
-
-<!--**Instructor Note**: Refer back to `main` method and point out `static` modifier. Maybe eliminate `static` from a method and point out the error. -->
-
-Any method called from within a `static` context must also be `static`. So for now, use `public static` for all methods. Again, we'll explain more on what this means later.
-
-### Return Type
-
-A method can return a value, but the type of that returned value must be specified so the calling method knows what to do with it.
-
-Let's see how that works. Create a new Java program using the given console template, or create a basic class with an inner `main` method. Then, code the two methods below. Use the commented out `print` statements to explain local scope.
-
-The problem:
-
-```java
-class Main {
-    int mySum;
-    
-    public static void main(String[] args) {
-        getSum();
-        // System.out.println(sum); // not available
-    }
-    
-    public static void getSum() {
-        int sum = 2 + 2;
-        System.out.println(sum);
-    }
-  }
-```
-
-The solution:
+**A method that returns the output of its task:**
 
 ```java
 class Main {
@@ -99,11 +50,6 @@ class Main {
         System.out.println(returned);
     }
     
-    // public static void getSum() {
-        // int sum = 2 + 2;
-        // System.out.println(sum);
-    // }
-    
     public static int returnSum() {
         int sum = 2 + 2;
         System.out.println(sum);
@@ -112,13 +58,59 @@ class Main {
   }
 ```
 
+**A method that doesn't return any output:**
+
+```java
+class Main {
+    int mySum;
+    
+    public static void main(String[] args) {
+        getSum();
+    }
+    
+    public static void getSum() {
+        int sum = 2 + 2;
+        System.out.println(sum);
+    }
+  }
+```
+
+### **Method Name**
+**Conventions**
+- The purpose of a method name is to be descriptive enough to indicate the method's task clearly.
+- Use a verb or verb phrases to describe that action
+- Method names should follow **camelCase** notation
+
+**Rules**
+- A method name can contain only letters (`a-z`,`A-Z`), digits (`0-9`) and underscores (`_`).
+- A method name cannot use spaces, special characters or java keywords.
+- A method name cannot start with a digit.
+
+### **Parameters**
+
+Parameters are placeholders in the method definition that accept values (known as arguments) when the method is called. They specify the type and number of inputs a method can accept. In Java:
+- Methods parameters are always passed by value.
+- A parameter is declared within paranthesis following the method name as `(<variable_type> <variable_name>)`.
+- A method can have no parameters, a single parameter or multiple parameters.
+- A method call must supply the parameters mentioned in the method declaration and they must match the number, order and type of the parameters.
+
+### **Method Block Statement**
+All the statements within the curly braces `{}` that follow the method declaration form the method's statement block.
 A method executes until it reaches a `return` statement or a closing curly brace. If a data type has been specified, that data (or `null`) must be returned, or the code will not compile.
 
-## Independent Practice: Discuss (10 min)
 
-Take five minutes and discuss the following questions with the person next to you:
+## Independent practice: Discussion on the `main` method
 
-- What are some data types a method could return?
-- Why might you want to return a value from a method?
+(10 minutes)
 
-Be ready to share your answers to the class.
+
+We've already encountered the `main` method multiple times. Every Java program needs it. It's the entry point to the rest of the application, and it will invoke all of the other methods required by our program. Let's briefly review it and reflect on the following questions:
+
+```java
+public static void main(String[] args)
+```
+
+1. Why is the `main` method's access modifier `public`?
+2. Why is the `main` method's non-access modifier `static`?
+3. Why is the `main` method's return type `void`?
+4. Why does the `main` method needs to have a string array parameter called 'args'?

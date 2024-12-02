@@ -18,11 +18,32 @@ repo {
 
 courses {
   new {
+    name = "jcd"
+    microlessons {
+      // add microlessons here, in the order they should be delivered
+      mls.setup
+	  mls.methods
+      mls.scope
+    }
+  }
+  
+  new {
+    name = "jsc"
+    microlessons {
+      // add microlessons here, in the order they should be delivered
+      mls.setup
+	  mls.methods
+      mls.scope
+    }
+  }
+
+  new {
     name = "fallback"
     microlessons {
       // add microlessons here, in the order they should be delivered
-      mls.methods
-      mls.writeMethods
+      mls.setup
+	  mls.methods
+      mls.scope
     }
   }
 }

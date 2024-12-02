@@ -2,6 +2,13 @@ import "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/univer
 
 // Add microlessons here, in the order they should be delivered
 
+setup = new Template.Microlesson {
+  friendlyName = "Setup"
+  dirName = "setup"
+  type = "Content"
+  videoUrl = ""
+}
+
 methods = new Template.Microlesson {
   friendlyName = "Methods"
   dirName = "methods"
@@ -9,9 +16,9 @@ methods = new Template.Microlesson {
   videoUrl = ""
 }
 
-writeMethods = new Template.Microlesson {
-  friendlyName = "Write Methods"
-  dirName = "write-methods"
+scope = new Template.Microlesson {
+  friendlyName = "Scope"
+  dirName = "scope"
   type = "Content"
   videoUrl = ""
 }
