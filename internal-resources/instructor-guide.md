@@ -8,7 +8,7 @@
 1. Why is the main method's access modifier public?
    - When we run a Java program, the Java Virtual Machine (JVM) looks for the main method to call it to start the program. Since the JVM is an entity outside `main` method's class and package, it's access modifier should be declared as `public` to be visible and accessible to the JVM.
 2. Why is the main method's non-access modifier static?
-   -  The JVM does not instantiate (create an object) the class in which the `main` method is defined. It calls it using the class name. Hence the `main` method needs to be declared as a `static` method to belong to the class and not it's instantiated object.
+   - The JVM does not instantiate (create an object) the class in which the `main` method is defined. It calls it using the class name. Hence the `main` method needs to be declared as a `static` method to belong to the class and not it's instantiated object.
 3. Why is the main method's return type void?
    - The `main` method's only job is to start the program execution. The JVM does not expect any data to be returned from `main`.
 4. Why does the main method needs to have a string array parameter called 'args'?

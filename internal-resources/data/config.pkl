@@ -22,7 +22,7 @@ courses {
     microlessons {
       // add microlessons here, in the order they should be delivered
       mls.setup
-	  mls.methods
+	    mls.methods
       mls.scope
     }
   }
@@ -32,7 +32,7 @@ courses {
     microlessons {
       // add microlessons here, in the order they should be delivered
       mls.setup
-	  mls.methods
+	    mls.methods
       mls.scope
     }
   }

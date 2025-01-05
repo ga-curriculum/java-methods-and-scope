@@ -1,5 +1,5 @@
 <h1>
-  <span class="headline">Java Data Types and Variables</span>
+  <span class="headline">The Heap and Garbage Collection in Java</span>
   <span class="subhead">Setup</span>
 </h1>
 
@@ -9,7 +9,7 @@ Launch the IntelliJ IDEA application.
 
 Select the **New Project** option.
 
-Name the project `java-control-flow`.
+Name the project `the-heap-and-garbage-collection-in-java`.
 
 Create the project in the <code class="filepath">~/code/ga/lectures</code> directory.
 
@@ -21,21 +21,19 @@ Ensure the JDK used is **temurin-17**. This should be the default setting when s
 
 Ensure that the **Add sample code** option is not checked.
 
-After confirming that the **New project** window looks similar to the screenshot below, select the **Create** button.
+After confirming that the **New Project** window looks similar to the screenshot below, select the **Create** button. The name of the project should be `the-heap-and-garbage-collection-in-java`, not `untitled`.
 
-![A new project being created with the appropriate values - java-data-types-and-variables is the project name, it's located in the ~/code/ga/lectures directory, the JDK is temurin-17, and the add sample code option is has been unchecked.](./assets/new-project-complete.png)
+![A new project being created in the ~/code/ga/lectures directory, the JDK is temurin-17, and the add sample code option is has been unchecked. The name of the project should be the-heap-and-garbage-collection-in-java.](./assets/new-project-complete.png)
 
 Right-click on the <code class="filepath">src/main/java</code> directory and select **New** > **Java Class**, as shown in the screenshot below:
 
-![The beginnings of a new Java class in the src/main/java directory](./assets/new-java-class.png)
+![The beginnings of a new Java class in the src/main/java directory.](./assets/new-java-class.png)
 
 Name your new class `org.example.Main` as shown below.
 
-![The org.example.Main class getting created](./assets/create-new-java-class.png)
+![The org.example.Main class being created.](./assets/create-new-java-class.png)
 
-When your **New Java Class** prompt looks like the above, select the **Class** option from the list, and you should be taken to the new <code class="filepath">Main.java</code> file as shown in this screenshot:
-
-![Finally, we have a Main class!](./assets/new-project-final.png)
+When your **New Java Class** prompt looks like the above, select the **Class** option from the list. You should be taken to the new <code class="filepath">Main.java</code> file.
 
 Add the required `main()` method inside of the `Main` class, including a print statement to confirm our setup worked:
 
@@ -45,7 +43,7 @@ Add the required `main()` method inside of the `Main` class, including a print s
     }
 ```
 
-Run this file now to test that our setup worked. Use the green play button in the top bar shown in the screenshot below, or use <kbd>Ctrl</kbd> + <kbd>R</kbd>.
+Run this file now to test that our setup worked. Use the green play button in the top bar, or use <kbd>Ctrl</kbd> + <kbd>R</kbd>.
 
 ![Run the Main.java file](./assets/run-file.png)
 
