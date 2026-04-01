@@ -28,9 +28,9 @@ Anyone can code. The ability to write well-organized and maintainable code sets 
 
 ### Course landing pages
 
-- [JCD - Java Career Development Program](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/java-methods-and-scope/canvas-landing-pages/jcd.html)
-- [JSC - Java Short Course](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/java-methods-and-scope/canvas-landing-pages/jsc.html)
-- [Fallback](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/java-methods-and-scope/canvas-landing-pages/fallback.html)
+- [JCD - Java Career Development Program](https://ga-curriculum.github.io/java-methods-and-scope/canvas-landing-pages/jcd.html)
+- [JSC - Java Short Course](https://ga-curriculum.github.io/java-methods-and-scope/canvas-landing-pages/jsc.html)
+- [Fallback](https://ga-curriculum.github.io/java-methods-and-scope/canvas-landing-pages/fallback.html)
 
 ### Resources
 
@@ -42,4 +42,4 @@ Anyone can code. The ability to write well-organized and maintainable code sets 
 
 ---
 
-**Find a 👾 bug 👾 or have suggestions? [Let us know](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/module-feedback.html)!**
+**Find a 👾 bug 👾 or have suggestions? [Let us know](https://ga-curriculum.github.io/universal-resources-internal/module-feedback.html)!**
